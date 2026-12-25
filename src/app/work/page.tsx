@@ -8,7 +8,7 @@ export default function Work() {
   const projects = [
     {
       name: "santé",
-      details: "product / jan 2025 - present",
+      details: "Head of Product / jan 2025 - present",
       description: "",
       link: "https://www.santehq.com/"
     },
